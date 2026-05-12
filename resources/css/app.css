@@ -1,0 +1,45 @@
+.serif {
+                font-family: 'Playfair Display', serif;
+            }
+
+            /* Subtle Star Background */
+            .stars {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: radial-gradient(circle at center, #1e293b 0%, #020617 100%);
+                z-index: -1;
+            }
+
+            .glass-dark {
+                background: rgba(15, 23, 42, 0.6);
+                backdrop-filter: blur(16px);
+                border: 1px solid rgba(255, 255, 255, 0.05);
+            }
+
+            .glow-blue {
+                box-shadow: 0 0 20px rgba(56, 189, 248, 0.15);
+            }
+
+            .project-card:hover .project-img {
+                transform: scale(1.05);
+                filter: brightness(1.2);
+            }
+
+            .gradient-text {
+                background: linear-gradient(to right, #38bdf8, #818cf8);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+
+            .aura {
+                position: absolute;
+                width: 400px;
+                height: 400px;
+                background: radial-gradient(circle, rgba(56, 189, 248, 0.08) 0%, transparent 70%);
+                border-radius: 50%;
+                z-index: -1;
+                filter: blur(40px);
+            }
